@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+*.log
+mysql-data/
+generate-hash.js
